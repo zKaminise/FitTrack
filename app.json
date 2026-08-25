@@ -1,17 +1,25 @@
 {
   "expo": {
-    "name": "fittrack",
+    "name": "FitTrack",
     "slug": "fittrack",
     "version": "1.0.0",
+    "scheme": "fittrack",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0B0B0F",
+      "resizeMode": "contain"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fittrack.app"
     },
     "android": {
+      "package": "com.fittrack.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0B0B0F",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -19,7 +27,21 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/favicon.png",
+      "themeColor": "#0B0B0F",
+      "backgroundColor": "#0B0B0F",
+      "display": "standalone",
+      "name": "FitTrack",
+      "shortName": "FitTrack",
+      "description": "Seu treino de hoje, seu histórico e sua evolução — em poucos toques."
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false
     }
   }
 }

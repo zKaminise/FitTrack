@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node10",
+    "ignoreDeprecations": "6.0",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "lib": ["ES2020"],
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": { "@/*": ["src/*"] },
+    "outDir": "./.verify-build",
+    "rootDir": "./src"
+  },
+  "include": [
+    "src/domain/**/*.ts",
+    "src/auth/validation.ts",
+    "src/auth/validation.test.ts",
+    "src/data/appTypes.ts",
+    "src/data/supabase/mappers.ts",
+    "src/data/supabase/mappers.test.ts",
+    "src/data/supabase/merge.ts",
+    "src/data/supabase/merge.test.ts",
+    "src/domain/upload.ts",
+    "src/domain/upload.test.ts"
+  ]
+}
